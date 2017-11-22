@@ -42,3 +42,5 @@ After all, click ** "Build Solution" **
 
 It will take approx 5 min at modern computers. Then, you can copy the file "run3_r.exe" to the root game folder.
 ![](13.png)
+
+I work in Windows 8.1 system, everything builds fine. 
